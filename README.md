@@ -12,7 +12,7 @@ A wordless cat crime scene told in a single image: the program writes a 1024x102
 python3 main.py
 ```
 
-This writes the 1024x1024 image to `/output/entry.png`, deterministically, every run.
+This writes the 1024x1024 image to `/output/entry.png`, deterministically, every run. Before writing, the program verifies the embedded image size, its SHA-256 digest, and its 1024x1024 JPEG dimensions.
 
 ---
 
