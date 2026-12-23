@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Wordless cat crime scene: write the 1024x1024 entry image.
 
 Deterministic: the embedded JPEG bytes are written unchanged to
